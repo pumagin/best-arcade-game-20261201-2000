@@ -1,0 +1,41 @@
+/* style.css — the page around the canvas: a dark frame that lets the
+   night garden fill the window, and nothing else. */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #05070f;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Trebuchet MS", system-ui, sans-serif;
+}
+
+#stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: min(100vw, calc(100vh * 16 / 9));
+}
+
+#game {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+  box-shadow: 0 0 60px rgba(90, 140, 255, 0.18), 0 0 0 1px rgba(255, 255, 255, 0.06);
+  cursor: crosshair;
+  touch-action: none;
+}
+
+#hint {
+  margin: 0;
+  color: rgba(238, 246, 224, 0.55);
+  font-size: 13px;
+  letter-spacing: 0.04em;
+}
